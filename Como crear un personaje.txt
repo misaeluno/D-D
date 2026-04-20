@@ -3,13 +3,14 @@ Intrucciones sencilla para crear un personaje.
 1-Busca que raza quieres ser. Hay 8 razas bacicas para comenzar
 
 	1. El Humano
-	2. El Elfo
+	2. El Elfo (Alto Elfo, Elfo del bosque, Elfo oscuro)
 	3. El Semi-Elfo
 	4. El Semi-Orco
 	5. El Tefling
-	6. El Mediano
-	7. El Gnomo
-	8. El Drakonito
+	6. El Mediano (Pies ligeros, fornido)
+	7. El Gnomo (Gnomo de los bosques, Gnomo de las rocas)
+	8. El Draconido (Debe elegir color ó metal)
+	9. El Enano (Enano de las montañas. Enano de las colinas)
 
 2- Que clase quieres ser. Igual que las Razas hay algunas bacicas para principiante
 
@@ -22,18 +23,30 @@ Intrucciones sencilla para crear un personaje.
 	7.  El Barbaro
 	8.  El Druida
 	9.  El Seductor = Bardo
-        10. El Artificiero
+        10. El Artífice
         11. El Luchador
 	12. El Monje
 
-3- Ahora a tu izqueirda estan tus destrazas
+3- Ahora a tu izqueirda estan tus atributos y para que sirve
 
-	1. Fuerza
-	2. Destreza
-	3. Constitucion
-	4. Inteligencia
-	5. Sabiduria
-	6. Carisma
+	1. Fuerza		: Define la clase de amras y armadura que puedes
+				  llevar, Agarrar cosas, Lanzar cosas
+
+	2. Destreza		: Define tus reflejos (aumenta tu clase de armadura)
+				  Aumenta tu iniciativa, Permite usar herramientas
+				  de sigilo
+
+	3. Constitucion		: Define tu salud maxima, Tu capacidad de detener 
+				  enfermedades, Aumenta tu aguante y resistencia
+
+	4. Inteligencia		: Define tu conocimiento bruto, cuánto sabes sobre temas
+				  concretos y generales
+
+	5. Sabiduria		: Define tu sentido común, capacidad para ver a través de
+				  mentiras, para aplicar medicina, percibir cosas en el mundo
+
+	6. Carisma		: Define tu belleza, si eres capaz de engañar o convencer
+				  a alguien, interpretar música o danza imitar a otros
 
 4-Ahora debes colocar los siguientes numeros
 en los pequeños circulos. Tu eligues en cual colocas cada uno
@@ -45,7 +58,24 @@ en los pequeños circulos. Tu eligues en cual colocas cada uno
 	10
 	8
 
-5- Estos numeros se transforman en otros mas pequeño que se colocan en el 
+5- Bien, ahora según tu raza debes sumar a los primeros numeros que pusiste
+
+	Humano			: +1 en todas las estadisticas
+	Elfo de los bosques	: +2 en destreza y +1 de sabiduria
+	Alto Elfo		: +2 en destreza y +1 de inteligencia
+	Elfo Oscuro (Drow)	: +2 en destreza y +1 de carisma
+	Semi-Elfo		: +2 en carisma y +2 puntos extras a lo que quieras
+	Semi-Orco		: +2 en fuerza y + 1 constitucion
+	Tefling			: +2 en carisma y +1 inteligencia
+	Mediano	pies ligero	: +2 en destreza y +1 en carisma
+	Mediano	fornido		: +2 en destreza y +1 en constitucion
+	Gnomo de los bosqued	: +2 en inteligencia y +1destreza
+	Gnomo de la Roca	: +2 en inteligencia y +1 de constitucion
+	Dracónido		: +2 en fuerza y +1 carisma
+	Enano de las colinas	: +2 en constitucion y +1 en sabiduria
+	Enano de las montañas	: +2 en constitucion y +2 de fuerza
+
+6- Estos numeros se transforman en otros mas pequeño que se colocan en el 
 rectangulo grande
 
 	15 -> +2
@@ -55,19 +85,21 @@ rectangulo grande
 	10 ->  0
 	8  -> -1
 
-6- Bien, ahora segun tu raza debes sumar a los primeros numeros que pusiste
+	Los modificadores de los atributos siguen la siguiente fórmula para calcularlo:
 
-	Humano		: +1 en todas las destrezas
-	Elfo		: 
-	Semi-Elfo	:
-	Semi-Orco	:
-	Tefling		:
-	Mediano		:
-	Gnomo		:
-	Drakonito	:
+		Truncar((Atributo - 10) / 2)
+		ejemplo:  (15-10)/2 = 2.5 = +2
 
-7- ahora a la derecha de las destrezas hay un pequeño cuadrado que se llama
-"Beneficio por competencia" aca va un +2
+
+7- Ahora a la derecha de los atributos, hay un pequeño cuadrado que se llama
+"Bono de Competencia", el valor de este Bono depende del nivel del personaje:
+
+	Nivel	Bono de Competencia
+	1-4	+2
+	5-8	+3
+	9-12	+4
+	13-16	+5
+	17-20	+6
 
 8- justo de bajo esta un cuadrado que se llama "tiradas de salvacion"
 debes rellenar los circulos segun tu clase
@@ -81,27 +113,65 @@ debes rellenar los circulos segun tu clase
 	Barbaro			: Fuerza y Constitucion
 	Druida			: Inteligencia y Sabiduria
 	Seductor = Bardo	: Destreza y Carisma
-        Artificiero		: 
-        Luchador		:
+        Artificiero		: Inteligencia y Constitucion
+        Guerrero		: Fuerza y Constitucion
 	Monge			: Fuerza y Destreza
+	Explorador		: Fuerza y Destreza
 
 9- En el mismo cuadro, en el espacio en blanco pones el numero menor que te dio 
-en las destrezas (-1,0,+1,+2) pero si esta en el lugar donde rellenaste el 
-circulo este se le suma +2(1,+2,+3,+4)
+en los atributos (-1,0,+1,+2) pero si esta en el lugar donde rellenaste el 
+circulo este se le suma el respectivo Bono de Competencia (1,+2,+3,+4)
 
 10- De bajo hay un rectangulo mas grande, que se llama "Habilidades" y es igual que el 
 cuadro de recien, donde debes rellenar los circulos segun tu clase y colocar el valor del numero
 segun tu destreza a no ser que este marcado, ya que indica que a ese valor le sumas +2.
-	Paladin			:
-	Clerigo			:
-	Picaro			:
-	Mago			:
-	Hechicero		:
-	Brujo			:
-	Barbaro			:
-	Druida			:
-	Seductor = Bardo	:
-        Artificiero		:
-        Luchador		:
-	Monje			:
 
+	Paladin			: Elegir 2 de : Atletismo, Intimidacion, Medicina, Perspicacia
+				  Persuacion, Religion
+
+	Clerigo			: Elegir 2 de : Histoia, Medicina, Perspicacia, Persuacion,
+				  Religion
+
+	Picaro			: Elegir 4 de : Acrobacia, Atletismo, Engaño, Interpretacion,
+				  Intimidacion, Investigacion, Juego de mano, Percepsion,
+				  Sigilo
+
+	Mago			: Elegir 2 de : Conocimiento arcano, Histora, Investigaciom,
+				  Medicina, Perspicacia, Religion
+
+	Hechicero		: Elegir 2 de : Conocimiento arcano, Engaño, Intimidacion,
+				  Perspicaci, Persuasion, Religion
+
+	Brujo			: Elegir 2 de : Conocimienton rcano, Engaño, Historia, Intimidacion,
+				  Investigacion, Naturaleza, Religion
+
+	Barbaro			: Elegir 2 de : Fuerza, Constitucion, Intimidacion, Naturaleza,
+				  Percepcion, Supervivencia, Trato de animales
+
+	Druida			: Elegir 2 de : Conocimiento arcano, Medicina, Natural,
+				  Percepcion, Perspicacia, Religion, Tratado con animales
+
+	Seductor = Bardo	: Elegir 3 entre todas las disponibles
+
+        Artificiero		: Elegir 2 de : Conocimineto arcano, Historia, Investigaccion,
+				  Medicina, Naturaleza, Percepcion, Juego de manos
+
+        Guerrero		: Elegir 2 de : Acrobaia, Atletismo, Historia, Intimidacion,
+				  Percepcion, Perspicacia, Supervivencia, Trato de animales
+
+	Monje			: Elegir 2 de : Acrobacia, Atletismo, Historia, Perspicacia,
+				  Religion, Sigilo
+
+	Explorador		: Elegir 3 de : Atletismo, Investigacion, Naturaleza, 
+				  Percepcion, Perspicacia, Sigilo, Supervivencia,
+				  Trato de animales
+
+Para saber tu vida (punto de golpé maximo) se usa la siguente formula
+	
+	lv = nivel del personaje
+	hd = un dado de golpe
+	con = modificador de constitutcion
+
+	Vida maxima = el maximo del "hd" + ["lv"-1 por el promedio aproximado asia arriba del "hd"] + con por "lv"
+
+	
